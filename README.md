@@ -12,11 +12,11 @@ ___
 UAC bypass + persistence + shellcode injector PoC using fodhelper registry hijack.
 
 **Features**
-- Bypasses UAC via fodhelper + .pwn hijack
-- Adds Defender exclusions
-- Drops and injects shellcode into ctfmon.exe
-- Establishes scheduled task persistence  
-- Runs with admin rights after bypass
+- UAC bypass via fodhelper + .pwn registry hijack
+- Downloads shellcode from URL to systemprofile
+- Shellcode injection into ctfmon.exe via remote thread
+- Persistence via scheduled task (logon, highest privileges)
+- Temporary ownership of protected folders
 
 **Warning**  
 For educational purposes only. Use responsibly.
